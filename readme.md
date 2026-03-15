@@ -25,19 +25,6 @@ DinnerLog is a simple and lightweight web application that helps users track the
 
 ---
 
-## 📂 Project Structure
-DinnerLog/
-│
-├── index.html
-├── styles.css
-├── script.js
-├── manifest.json
-│
-├── icons/
-│ └── icon.png
-│
-└── README.md
-
 
 ## 📊 How It Works
 
@@ -57,10 +44,3 @@ Steps:
 1. Open the website in your browser.
 2. Click **Install App** if the browser prompts.
 
----
-
-
-## 👨‍💻 Author
-
-**Yashodev Rout**  
-B.Tech Computer Science and Engineering
