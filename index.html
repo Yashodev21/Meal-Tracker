@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DinnerLog — Smart Meal Tracker</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#071022" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon.png" />
+  <link rel="apple-touch-icon" href="icons/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand-wrap">
+        <div class="logo" aria-hidden="true">
+          <img src="icons/icon.png" alt="DinnerLog Logo" width="44" height="44" style="border-radius:12px; box-shadow:0 2px 8px #0002;" />
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">DinnerLog</div>
+          <div class="brand-sub">Meal tracker</div>
+        </div>
+      </div>
+
+      <div class="top-controls">
+        <button class="icon-btn" id="prevMonth" title="Previous month">◀</button>
+        <div class="selects">
+          <select id="monthSelect" class="pill"></select>
+          <select id="yearSelect" class="pill"></select>
+        </div>
+        <button class="icon-btn" id="nextMonth" title="Next month">▶</button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="calendar-card">
+        <div class="calendar-header">
+          <div id="monthName" class="month-name"></div>
+          <div class="calendar-actions">
+            <button class="cta reset" id="resetMonth" title="Reset this month" style="color: brown; font-weight: bolder; background-color: burlywood; border-radius: 20px;" >Reset Month</button>
+            <!-- <button class="ghost" id="viewReport" title="Focus report">Report</button> -->
+          </div>
+        </div>
+
+        <div class="weekdays">
+          <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+        </div>
+
+        <div id="calendarGrid" class="calendar-grid" aria-live="polite"></div>
+      </section>
+
+      <aside class="report-card" id="reportCard">
+        <div class="report-top">
+          <h3>Report</h3>
+          <div id="reportMonthLabel" class="report-month"></div>
+        </div>
+
+        <div class="report-body">
+          <div class="report-section">
+            <h4 style="color: cornflowerblue;">Dinner Done</h4>
+            <div id="doneList" class="dates-list">—</div>
+          </div>
+          <div class="report-section">
+            <h4 style="color:indianred;">Skipped</h4>
+            <div id="skippedList" class="dates-list">—</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="app-footer">👌👌👌</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
